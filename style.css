@@ -1,0 +1,209 @@
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #d8dbff;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+ /* ---------- CARD 1: CONTACT LIST ---------- */
+  .card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    width: 320px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 5px;
+  }
+
+  .tabs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+  }
+
+  .tabs button {
+    background: none;
+    border: none;
+    font-size: 13px;
+    cursor: pointer;
+    color: #777;
+    padding: 6px 6px;
+    border-radius: 10px;
+  }
+
+  .tabs button.active,
+  .tabs button:hover {
+    background: #5a67f2;
+    color: #fff;
+  }
+
+  .search-bar {
+    background: #f3f4ff;
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin: 10px 0 15px;
+    display: flex;
+    align-items: center;
+  }
+
+  .search-bar input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex-grow: 1;
+    font-size: 13px;
+    color: #555;
+  }
+
+  .contact-list {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+  }
+
+  .contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .contact:hover {
+    background: #f5f5ff;
+  }
+
+  .contact img {
+    width: 42px;
+    height: 42px;
+    border-radius: 60%;
+    margin-right: 16px;
+  }
+
+  .contact-info {
+    flex-grow: 1;
+  }
+
+  .contact-name {
+    font-weight: 400;
+    font-size: 15px;
+  }
+
+  .contact-number {
+    font-size: 13px;
+    color: #777;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  button.action-btn {
+    flex: 1;
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    transition: background 0.3s;
+  }
+
+  .add-btn {
+    background: #5a67f2;
+    margin-right: 10px;
+  }
+  .add-btn:hover { background: #4452db; }
+
+  .del-btn {
+    background: #ff5252;
+  }
+  .del-btn:hover { background: #e13d3d; }
+
+  /* ---------- CARD 2: CONTACT DETAILS ---------- */
+  .contact-detail {
+    background: #fff;
+    border-radius: 24px;
+    width: 320px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  }
+
+  .detail-header {
+    background: linear-gradient(145deg, #7f7ff8, #6e6ef2);
+    color: white;
+    text-align: center;
+    padding: 30px 20px 50px;
+    position: relative;
+  }
+
+  .detail-header img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin-bottom: 10px;
+  }
+
+  .detail-header h3 {
+    margin: 5px 0;
+  }
+
+  .icon-row {
+    display: flex;
+    justify-content: space-around;
+    background: #fff;
+    border-radius: 18px;
+    padding: 12px;
+    margin: 10px 10px 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+
+  .icon {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    cursor: pointer;
+  }
+
+  .icon span {
+    display: block;
+    font-size: 22px;
+    color: #5a67f2;
+    margin-bottom: 3px;
+  }
+
+  .detail-body {
+    padding: 15px 20px 25px;
+  }
+
+  .detail-item {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .detail-item .label {
+    color: #777;
+    font-size: 13px;
+  }
+
+  .detail-item .value {
+    font-weight: 600;
+    font-size: 14px;
+  }
+ 

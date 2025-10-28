@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Phonebook — Two Card</title>
+    <!--CSS file-->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CARD 1: CONTACT LIST -->
+  <div class="card">
+    <div class="title">My Contacts</div>
+    <div class="tabs">
+      <button class="active">All Contacts</button>
+      <button>Office</button>
+      <button>Family</button>
+      <button style="background:#5a67f2;color:#fff;">+ New Group</button>
+    </div>
+    <!--Search bar-->
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search by name or number">
+    </div>
+
+    <div class="contact-list" id="contactList"></div>
+    <!--Buttons -->
+    <div class="buttons">
+      <button class="action-btn add-btn" id="addContact">Add Contact</button>
+      <button class="action-btn del-btn" id="deleteContact">Delete</button>
+    </div>
+  </div>
+
+  <!-- CARD 2: CONTACT DETAIL -->
+  <div class="contact-detail" id="contactDetail">
+    <div class="detail-header">
+        <h3>Select a Contact</h3>
+      <p>Details will appear here</p>
+    </div>
+    <!--Icons section-->
+    <div class="icon-row">
+      <div class="icon"><span>💬</span>Message</div>
+      <div class="icon"><span>📞</span>Call</div>
+      <div class="icon"><span>🎥</span>Video</div>
+      <div class="icon"><span>✉️</span>Mail</div>
+    </div>
+    <!--Details of Contact-->
+    <div class="detail-body">
+      <div class="detail-item"><span class="label">Mobile:</span><span class="value">-</span></div>
+      <div class="detail-item"><span class="label">Group:</span><span class="value">-</span></div>
+      <div class="detail-item"><span class="label">Link Numbers:</span><span class="value">-</span></div>
+      <div class="detail-item"><span class="label">Share Contact:</span><span class="value">-</span></div>
+      <div class="detail-item"><span class="label">Add to Favorites:</span><span class="value">-</span></div>
+      <div class="detail-item"><span class="label">Share My Location:</span><span class="value">-</span></div>
+    </div>
+  </div>
+    <!--JS file-->
+ <script src="script.js"></script>
+</body>
+</html>
